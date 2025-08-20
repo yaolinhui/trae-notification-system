@@ -1,0 +1,21 @@
+# Trae Notification System Dependencies
+# Python 3.6+ required
+
+# Windows notification support (optional)
+win10toast>=0.9
+
+# Cross-platform notification alternative (optional)
+plyer>=2.0
+
+# Development dependencies (optional)
+pytest>=6.0
+pytest-cov>=2.0
+flake8>=3.8
+black>=21.0
+
+# Documentation dependencies (optional)
+mkdocs>=1.2
+mkdocs-material>=7.0
+
+# Note: Core functionality works without any dependencies
+# These packages are only needed for enhanced features or development

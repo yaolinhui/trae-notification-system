@@ -1,0 +1,46 @@
+{
+  "notification_settings": {
+    "enabled": true,
+    "default_title": "Trae通知",
+    "default_duration": 5000,
+    "sound_enabled": true
+  },
+  "platform_preferences": {
+    "windows": {
+      "primary": "burnttoast",
+      "fallback": ["win10toast", "msg"]
+    },
+    "macos": {
+      "primary": "osascript",
+      "fallback": ["terminal-notifier"]
+    },
+    "linux": {
+      "primary": "notify-send",
+      "fallback": ["zenity"]
+    }
+  },
+  "message_templates": {
+    "build_success": {
+      "title": "构建成功",
+      "message": "项目已成功构建完成"
+    },
+    "build_failed": {
+      "title": "构建失败",
+      "message": "项目构建过程中出现错误"
+    },
+    "test_passed": {
+      "title": "测试通过",
+      "message": "所有测试用例已通过"
+    },
+    "deployment_complete": {
+      "title": "部署完成",
+      "message": "应用已成功部署到目标环境"
+    }
+  },
+  "integration_examples": {
+    "vscode_tasks": true,
+    "npm_scripts": true,
+    "git_hooks": true,
+    "ci_cd": true
+  }
+}
